@@ -1,0 +1,28 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ChatVault</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="popup">
+    <div class="wrap">
+      <div class="top">
+        <div class="brand">ChatVault</div>
+        <button id="openVaultBtn" class="btn">Open Vault</button>
+      </div>
+
+      <div id="status" class="status" role="status" aria-live="polite"></div>
+
+      <div class="filters">
+        <select id="folderFilter" class="select"></select>
+        <input id="search" class="search" placeholder="Search clips..." />
+      </div>
+
+      <div id="list" class="list"></div>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

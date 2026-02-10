@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "ChatVault",
+  "description": "Save important AI prompts and responses instantly",
+  "version": "0.1.0",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/chatvaulticontransparent-16x16.png",
+      "32": "icons/chatvaulticontransparent-32x32.png",
+      "48": "icons/chatvaulticontransparent (48 x 48 px).png",
+      "128": "icons/chatvaulticontransparent (128 x 128 px).png"
+    }
+  },
+  "icons": {
+    "16": "icons/chatvaulticontransparent-16x16.png",
+    "32": "icons/chatvaulticontransparent-32x32.png",
+    "48": "icons/chatvaulticontransparent (48 x 48 px).png",
+    "128": "icons/chatvaulticontransparent (128 x 128 px).png"
+  },
+  "host_permissions": ["https://chat.openai.com/*", "https://chatgpt.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://chat.openai.com/*", "https://chatgpt.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

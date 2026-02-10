@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ChatVault Vault</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="page">
+    <div class="page-wrap">
+      <header class="page-header">
+        <div>
+          <div class="page-title">ChatVault Vault</div>
+          <div class="page-sub">Browse, search, and manage saved clips.</div>
+        </div>
+      </header>
+
+      <div id="status" class="status" role="status" aria-live="polite"></div>
+
+      <div class="filters row">
+        <select id="folderFilter" class="select"></select>
+        <input id="search" class="search" placeholder="Search clips..." />
+      </div>
+
+      <div class="new-folder">
+        <input id="newFolderName" class="input" placeholder="New folder name" />
+        <button id="newFolderBtn" class="btn">Create folder</button>
+      </div>
+
+      <div id="list" class="list"></div>
+    </div>
+
+    <script src="vault.js"></script>
+  </body>
+</html>

@@ -1,0 +1,45 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ChatVault Clip</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="page">
+    <div class="page-wrap">
+      <header class="page-header">
+        <div>
+          <div id="title" class="page-title">Clip</div>
+          <div id="meta" class="page-sub"></div>
+        </div>
+        <div class="page-actions">
+          <button id="backBtn" class="btn">Back to Vault</button>
+          <button id="openChatBtn" class="btn secondary">Open Chat</button>
+        </div>
+      </header>
+
+      <div id="status" class="status" role="status" aria-live="polite"></div>
+
+      <div id="clipActions" class="clip-actions">
+        <button id="copyPromptBtn" class="btn">Copy Prompt</button>
+        <button id="copyResponseBtn" class="btn">Copy Response</button>
+        <button id="copyBothBtn" class="btn primary">Copy Both</button>
+      </div>
+
+      <div id="clipContent">
+        <div class="section">
+          <div class="section-title">Prompt</div>
+          <div id="prompt" class="panel pre"></div>
+        </div>
+
+        <div class="section">
+          <div class="section-title">Response</div>
+          <div id="response" class="panel pre"></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="clip.js"></script>
+  </body>
+</html>
